@@ -1,0 +1,22 @@
+# system1 run: python -m claims_intake.run --all
+Thu Nov 26 21:29:59 UTC 2026
+run_dir: /voc/work/h/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution/runs/20261126_213000
+[claim_01_kitchen_fire] policy=POL-1001 expected=routed
+  → outcome=escalated turns=3 clarifications=0 tokens=9292/452 est=$0.0116
+[claim_02_stolen_bike] policy=POL-1007 expected=routed
+  → outcome=routed turns=5 clarifications=0 tokens=17212/806 est=$0.0212
+[claim_03_water_damage] policy=POL-1004 expected=routed
+  → outcome=routed turns=5 clarifications=1 tokens=17398/1134 est=$0.0231
+[claim_04_neighbor_injury] policy=POL-1002 expected=routed
+  → outcome=escalated turns=2 clarifications=0 tokens=6401/616 est=$0.0095
+[claim_05_auto_collision] policy=POL-1003 expected=routed
+  → outcome=routed turns=4 clarifications=0 tokens=15304/1034 est=$0.0205
+[claim_06_low_confidence_escalation] policy=POL-1008 expected=escalated
+  → outcome=escalated turns=3 clarifications=0 tokens=9441/573 est=$0.0123
+[claim_07_tree_falls_on_car] policy=POL-1005 expected=routed
+  → outcome=escalated turns=2 clarifications=0 tokens=6186/415 est=$0.0083
+[claim_08_minor_porch_damage] policy=POL-1006 expected=routed
+  → outcome=routed turns=4 clarifications=0 tokens=14394/871 est=$0.0187
+summary: /voc/work/h/Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution/runs/20261126_213000/summary.md
+total estimated cost: $0.1251
+exit code: 0
